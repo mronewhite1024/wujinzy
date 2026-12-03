@@ -1,0 +1,32 @@
+{
+  "id": "wujinzy",
+  "name": "无尽资源",
+  "version": "1.0.0",
+  "description": "无尽资源（wujinzy.com / .net / .co / .cc 同一站）· MacCMS 采集接口 · 分类、搜索、详情与直连 HLS 播放 · 四域名与双接口主备",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "wujinzy.com",
+    "www.wujinzy.com",
+    "wujinzy.net",
+    "www.wujinzy.net",
+    "wujinzy.co",
+    "www.wujinzy.co",
+    "wujinzy.cc",
+    "www.wujinzy.cc",
+    "api.wujinapi.com",
+    "api.wujinapi.me",
+    "pic.wujintupian.com",
+    "pic.youkupic.com",
+    "*.ppqrrs.com",
+    "*.adfg8.vip",
+    "*.wujinapi.com",
+    "*.wujinapi.me"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "baseUrl": "https://wujinzy.com",
+  "allowEmptyCatalog": true
+}
